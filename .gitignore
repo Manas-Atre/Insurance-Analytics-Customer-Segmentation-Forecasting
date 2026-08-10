@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated analysis outputs
+outputs/figures/*
+outputs/reports/*
+
+# Local datasets (keep sample/public data only)
+data/*.csv

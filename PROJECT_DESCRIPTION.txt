@@ -1,0 +1,12 @@
+Insurance Analytics, Customer Segmentation & Forecasting — Personal Project
+
+An end-to-end Python Data Science and Machine Learning project analyzing
+insurance customer data through data cleaning, exploratory data analysis,
+feature selection, supervised machine learning, ARIMA time-series forecasting,
+K-Means customer segmentation, and an interactive Plotly/Dash dashboard.
+
+The project compares Random Forest, Logistic Regression, and SVC models,
+exports feature-importance and segmentation reports, and provides an
+interactive view of customer segments. The original ForseAI task is used as
+the foundation, while the portfolio version makes the classification target
+explicit and organizes the work into a reproducible Python project structure.
